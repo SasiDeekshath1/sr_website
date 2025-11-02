@@ -1,0 +1,65 @@
+.sr-bg {
+  background-color: #0A192F;
+  height:100vh;
+}
+
+
+.card {
+  text-align: center;
+  background-color: white;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  padding: 5px;
+  background-size: cover;
+}
+
+
+.main-heading {
+  font-family: "Roboto";
+}
+
+
+.paragraph {
+  font-family: "Roboto";
+}
+
+
+.heading{
+   font-family: "Roboto";
+   font-size: 12px; 
+}
+
+
+.button {
+  color: white;
+  background-color: #25b1cc;
+  width: 138px;
+  height: 36px;
+  border-width: 0px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.bg-learning{
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 15px;
+}
+
+.bg-main-learning{
+    background-color: darkcyan;
+    background-size: cover;
+    height: 100%;
+}
+
+.learner_heading{
+    font-size: 25px;
+    color: green;
+}
+
+.bg-main-learningjourney{
+    background-color: #b2ac88;
+    background-size: cover;
+    height: 100%;
+}
